@@ -1,0 +1,2 @@
+# AI-Based-Smart-Multi-Sensor-and-Vision-System-for-Real-Time-Elderly-Monitoring
+This project presents an AI-based smart monitoring system for elderly individuals living alone. It combines vision-based monitoring and multiple sensors to detect inactivity or emergencies. When abnormal activity is detected, the system sends real-time alerts to caregivers, improving safety and providing reliable support for independent elders.
